@@ -27,13 +27,22 @@ jobs:
           node-version: "22"
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm install --legacy-peer-deps --no-audit --no-fund
 
       - name: Build Vite bundle
         run: npm run build
 
+      - name: Build single-file offline HTML
+        run: npm run build:offline && cp dist-offline/presentation-offline.html dist/presentation-offline.html
+
       - name: Add SPA 404 fallback
         run: cp dist/index.html dist/404.html
+
+      - name: Upload offline HTML artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: presentation-offline-html
+          path: dist-offline/presentation-offline.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

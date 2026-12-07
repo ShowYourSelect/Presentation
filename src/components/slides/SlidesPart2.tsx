@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { SlideImage } from '../SlideImage';
+import risographCraftImg from '../../assets/images/risograph_paper_craft_1796661878529.jpg';
+import opticalPrismImg from '../../assets/images/optical_prism_studio_1796661878955.jpg';
 
 /* ============================================================================
    SLIDE 05: ШВЕЙЦАРСКАЯ ИНФОГРАФИКА (Bauhaus Modular Data)
@@ -236,7 +238,7 @@ export function Slide06() {
           <div className="absolute inset-0 translate-x-3 translate-y-3 bg-[#1E2A78]" />
           <div className="relative h-full w-full border-2 border-[#1E2A78] bg-white overflow-hidden">
             <SlideImage
-              src={`${import.meta.env.BASE_URL}src/assets/images/risograph_paper_craft_1796661878529.jpg`}
+              src={risographCraftImg}
               alt="Коллаж из рваной хлопковой бумаги в кобальтовом и коралловом цветах ризографии"
               className="w-full h-full object-cover"
               fallbackTitle="Текстура ризографа"
@@ -337,7 +339,7 @@ export function Slide07() {
         <div className="col-span-6 h-full max-h-[490px] relative">
           <div className="h-full w-full rounded-2xl overflow-hidden border border-white/80 shadow-[0_24px_60px_-15px_rgba(15,23,42,0.14)] bg-white/50">
             <SlideImage
-              src={`${import.meta.env.BASE_URL}src/assets/images/optical_prism_studio_1796661878955.jpg`}
+              src={opticalPrismImg}
               alt="Оптические стеклянные призмы и титановые кольца на светлом сланце"
               className="w-full h-full object-cover"
               fallbackTitle="Оптическая рефракция"

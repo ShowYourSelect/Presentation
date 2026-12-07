@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { SlideImage } from '../SlideImage';
 import { SLIDES_META } from '../../data/slidesData';
+import organicCeramicImg from '../../assets/images/organic_ceramic_moss_1796661879152.jpg';
 
 /* ============================================================================
    SLIDE 09: ИНЖЕНЕРНЫЙ ЧЕРТЁЖ (Technical Blueprint)
@@ -179,7 +180,7 @@ export function Slide10() {
         <div className="col-span-6 h-full max-h-[480px] flex flex-col justify-center">
           <div className="w-full h-full rounded-[32px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(27,59,43,0.18)]">
             <SlideImage
-              src={`${import.meta.env.BASE_URL}src/assets/images/organic_ceramic_moss_1796661879152.jpg`}
+              src={organicCeramicImg}
               alt="Глиняная керамика ручной работы и живой мох на тёплом известняке"
               className="w-full h-full object-cover"
               fallbackTitle="Керамика и природный мох"

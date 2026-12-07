@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { SlideImage } from '../SlideImage';
+import brutalistMonolithImg from '../../assets/images/brutalist_monolith_cover_1796661876696.jpg';
+import japandiGalleryImg from '../../assets/images/japandi_gallery_light_1796661878116.jpg';
+import cinemaNoirImg from '../../assets/images/cinema_noir_beam_1796661878388.jpg';
 
 interface SlideProps {
   onNext: () => void;
@@ -68,7 +71,7 @@ export function Slide01({ onNext }: SlideProps) {
           <div className="relative flex-1 border border-[#0E0E0E] bg-[#E8E4DB] p-3 flex flex-col min-h-0">
             <div className="relative flex-1 overflow-hidden min-h-0">
               <SlideImage
-                src={`${import.meta.env.BASE_URL}src/assets/images/brutalist_monolith_cover_1796661876696.jpg`}
+                src={brutalistMonolithImg}
                 alt="Монументальная конструктивистская скульптура из бетона и стали"
                 className="w-full h-full object-cover object-center"
                 fallbackTitle="Конструктивистский монолит"
@@ -237,7 +240,7 @@ export function Slide03() {
         <div className="col-span-7 h-full max-h-[500px] flex flex-col justify-center">
           <div className="relative w-full h-full overflow-hidden">
             <SlideImage
-              src={`${import.meta.env.BASE_URL}src/assets/images/japandi_gallery_light_1796661878116.jpg`}
+              src={japandiGalleryImg}
               alt="Минималистичная галерея из светлого травертина и дуба в утреннем солнце"
               className="w-full h-full object-cover"
               fallbackTitle="Галерея из травертина"
@@ -314,7 +317,7 @@ export function Slide04() {
       {/* Main widescreen frame */}
       <div className="relative flex-1 overflow-hidden flex items-end">
         <SlideImage
-          src={`${import.meta.env.BASE_URL}src/assets/images/cinema_noir_beam_1796661878388.jpg`}
+          src={cinemaNoirImg}
           alt="Бетонный кинозал в темноте с тёплым лучом проектора"
           className="absolute inset-0 w-full h-full object-cover object-center"
           fallbackTitle="Кинематографический кадр"
